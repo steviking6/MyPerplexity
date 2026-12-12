@@ -9,9 +9,9 @@ export function Header({ theme, onToggleTheme, onNewChat, showNewChat }) {
       </span>
       <div className="header-actions">
         {showNewChat && (
-          <button className="button-ghost" onClick={onNewChat}>
+          <button className="button-ghost" onClick={onNewChat} aria-label="Nouvelle conversation">
             <PlusIcon />
-            Nouvelle conversation
+            <span className="hide-mobile">Nouvelle conversation</span>
           </button>
         )}
         <button

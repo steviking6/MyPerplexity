@@ -20,8 +20,14 @@ export const Answer = memo(function Answer({ text, sources, streaming }) {
     () => ({
       a({ href = '', children }) {
         if (href.startsWith('#cite-')) {
-          const id = href.slice('#cite-'.length)
-          return <Citation id={id} source={byId.get(id)} />
+          const ids = href.slice('#cite-'.length).split(',')
+          return (
+            <span className="citation-group">
+              {ids.map((id) => (
+                <Citation key={id} id={id} source={byId.get(id)} />
+              ))}
+            </span>
+          )
         }
         return (
           <a href={href} target="_blank" rel="noreferrer">

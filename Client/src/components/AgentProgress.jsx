@@ -13,7 +13,7 @@ function StepBody({ step }) {
     return (
       <div className="chips">
         {step.queries.map((query, i) => (
-          <span key={i} className="chip">
+          <span key={i} className="chip" title={query}>
             <SearchIcon width={13} height={13} />
             {query}
           </span>

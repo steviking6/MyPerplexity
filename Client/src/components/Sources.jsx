@@ -25,7 +25,7 @@ export function Sources({ sources }) {
         ))}
         {!expanded && hidden > 0 && (
           <button className="source-card source-more" onClick={() => setExpanded(true)}>
-            +{hidden} sources
+            +{hidden} source{hidden > 1 ? 's' : ''}
           </button>
         )}
       </div>

@@ -281,7 +281,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  max-width: 240px;
+  max-width: 320px;
   padding: 5px 12px;
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -557,6 +557,11 @@ a {
   margin: 16px 0;
 }
 
+.citation-group {
+  white-space: nowrap;
+  margin-left: 2px;
+}
+
 .citation {
   display: inline-grid;
   place-items: center;
@@ -645,6 +650,9 @@ a {
 }
 
 @media (max-width: 600px) {
+  .hide-mobile {
+    display: none;
+  }
   .home-title {
     font-size: 26px;
   }
